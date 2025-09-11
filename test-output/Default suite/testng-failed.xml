@@ -3,13 +3,24 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="tests.CartTest">
+      <class name="tests.SearchTest">
         <methods>
-          <include name="quitBrowser"/>
-          <include name="setDriver"/>
-          <include name="test"/>
+          <include name="testViewProductDetails"/>
+          <include name="testSearchProduct"/>
+          <include name="testApplyFilters"/>
+          <include name="setup"/>
+          <include name="testBlankSearch"/>
+          <include name="testSortLowToHigh"/>
         </methods>
-      </class> <!-- tests.CartTest -->
+      </class> <!-- tests.SearchTest -->
+      <class name="tests.LoginTest">
+        <methods>
+          <include name="verifyLoginTest"/>
+          <include name="invalidLoginTest"/>
+          <include name="setDriver"/>
+          <include name="validLoginTest"/>
+        </methods>
+      </class> <!-- tests.LoginTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

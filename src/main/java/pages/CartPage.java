@@ -151,6 +151,6 @@ public class CartPage {
 	
 	public static void main(String[] args) {
 		CartPage cp = new CartPage(DriverSetup.getDriver("chrome"));
-		;
+		
 	}
 }
